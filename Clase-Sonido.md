@@ -1,7 +1,7 @@
 La clase sonido hace uso de las librerías estándar de java, para esta he importado "InputStream, AudioSystem y Clip".
 
 La primera es una clase del paquete de entrada y salida, y esta es utilizada para crear un objeto en el que poder almacenar la ruta donde se encuentra el archivo de sonido.
-Como se puede observar en el constructor usamos el objeto path para conseguir un recuso a modo de stream ".getResourceAsStream(String direccion)" este método se le aplica a la clase principal de la aplicación, pero haciendo uso de .class que es como una herencia general para todas las clases.
+Como se puede observar en el constructor usamos el objeto path para conseguir un recuso a modo de stream ".getResourceAsStream(String direccion)" este método se le aplica a la clase principal de la aplicación, pero haciendo uso de .class, que hace referencia al objeto en ejecución de la clase a la que se le añade, y acceder a los métodos que se heredan de forma automática en java.
 
 En el método reproducirSonido(int tiempo) vemos que se añade throws InterruptedException, esto lo hace automáticamente eclipse al hacer uso de Thread.sleep(int ms) y lo siguiente que podemos observar es un try{}catch(Exception e){} que eclipse también crea automáticamente. En el try ponemos lo que queremos intentar hacer en el catch lo que tiene que hacer el programa en caso de error.
 aquí ya se hace uso de las otras dos clases
