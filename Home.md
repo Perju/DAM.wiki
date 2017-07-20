@@ -7,4 +7,4 @@ Se ha añadido una clase estática para leer datos desde el teclado, donde cada 
 Ejemplos de acceso a datos
 [[Ficheros|Ficheros]]
 
-actualizo la clase DNI para que además de comprobar si un NIF es correcto, no calcule la letra de un DNI, para usarla en un generador de NIFs a partir de DNIs
+actualizo la clase DNI para que devuelva la letra correcta para un NIF o DNI de ocho dígitos como los que se usan en España.
