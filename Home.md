@@ -6,7 +6,7 @@ Ejemplos de acceso a datos
 
 ## Programación de Servicios y Procesos
 Ejemplos de programación concurrente
-[[Banco|Banco]]
+[[Banco|Procesos-y-Servicios#ejercicio-banco]]
 
 ## Cosas mías
 ### Clase para reproducir sonido
